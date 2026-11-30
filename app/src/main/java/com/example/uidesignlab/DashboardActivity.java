@@ -223,6 +223,45 @@ public class DashboardActivity extends AppCompatActivity
         }
 
 
+        if (item.getItemId() == R.id.action_background) {
+            Intent intent = new Intent(this,
+                    BackgroundActivity.class);
+            startActivity(intent);
+            return true;
+        }
+
+        if (item.getItemId() == R.id.action_location) {
+
+            Intent intent = new Intent(
+                    this, LocationActivity.class);
+
+            startActivity(intent);
+
+            return true;
+        }
+
+        if (item.getItemId() == R.id.action_tts) {
+
+            Intent intent = new Intent(
+                    this, TtsActivity.class);
+
+            startActivity(intent);
+
+            return true;
+        }
+
+        if (item.getItemId() == R.id.action_alarm) {
+
+            Intent intent = new Intent(
+                    this, AlarmActivity.class);
+
+            startActivity(intent);
+
+            return true;
+        }
+
+
+
         return super.onOptionsItemSelected(item);
     }
 

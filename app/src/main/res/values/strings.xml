@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">UIDesignLab</string>
     <string name="welcome_message">Welcome to My Dashboard</string>
@@ -53,6 +54,44 @@
     <string name="delete_user">Delete</string>
     <string name="no_users">No users in the cloud yet</string>
     <string name="menu_cloud">Cloud Users</string>
+
+
+    <string name="bg_title">Background Work</string>
+    <string name="status_idle">Press a button to start</string>
+    <string name="start_heavy">Start Heavy Task</string>
+    <string name="freeze_ui">Freeze the UI (bad example)</string>
+    <string name="start_service">Start Download Service</string>
+    <string name="start_leaky">Start Leaky Task</string>
+    <string name="menu_background">Background Work</string>
+
+
+    <string name="stop_service">Stop Download Service</string>
+
+    <string name="location_title">Location</string>
+    <string name="location_idle">Press the button to get your location</string>
+    <string name="get_location">Get My Location</string>
+    <string name="start_updates">Start Live Updates</string>
+    <string name="stop_updates">Stop Updates</string>
+    <string name="menu_location">Location</string>
+
+    <string name="tts_title">Text to Speech</string>
+    <string name="tts_default">Welcome to the Mobile Application Development lab</string>
+    <string name="hint_speech">Type the text to speak</string>
+    <string name="speak">Speak</string>
+    <string name="stop_speaking">Stop</string>
+    <string name="tts_wait">Starting the voice...</string>
+    <string name="menu_tts">Text to Speech</string>
+
+    <string name="alarm_title">Alarm and Notification</string>
+    <string name="hint_seconds">Seconds from now</string>
+    <string name="schedule_alarm">Schedule Alarm</string>
+    <string name="cancel_alarm">Cancel Alarm</string>
+    <string name="alarm_idle">No alarm scheduled</string>
+    <string name="channel_name">Task Alerts</string>
+    <string name="channel_description">Channel for task reminders</string>
+    <string name="notif_title">Task Reminder</string>
+    <string name="notif_text">Your alarm has gone off!</string>
+    <string name="menu_alarm">Alarm</string>
 
 
 
